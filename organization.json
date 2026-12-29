@@ -1,0 +1,7 @@
+{
+  "id": "mcporigin",
+  "name": "mcporigin",
+  "description": "mcporigin checks who operates the remote MCP servers in the official MCP Registry, using public metadata. An approval from mcporigin means \"operator confirmed\". It is not a security review.",
+  "website": "https://mcporigin.dev",
+  "color": "#205579"
+}
